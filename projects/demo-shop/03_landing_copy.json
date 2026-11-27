@@ -1,0 +1,79 @@
+{
+  "product_name": "ShopNhanh",
+  "headline": "Xong việc cả tuần của shop trong 15 phút",
+  "subheadline": "(Dữ liệu mẫu) Công cụ tự động hoá việc lặp lại cho shop online nhỏ, bằng tiếng Việt.",
+  "headline_angle": "Tiết kiệm thời gian",
+  "headline_variants": [
+    {
+      "headline": "Thôi trả 500k mỗi lần thuê người đăng bài",
+      "subheadline": "(Dữ liệu mẫu) Tự động hoá với giá bằng một ly cà phê mỗi tuần.",
+      "angle": "Tiết kiệm tiền"
+    }
+  ],
+  "cta_text": "Nhận quyền dùng sớm",
+  "pains": [
+    "Mất cả buổi tối để làm việc lặp lại",
+    "Công cụ nước ngoài vừa đắt vừa khó dùng",
+    "Thuê ngoài thì tốn 300-500k mỗi lần"
+  ],
+  "benefits": [
+    {
+      "title": "Nhanh",
+      "description": "Làm trong vài phút thay vì vài giờ."
+    },
+    {
+      "title": "Tiếng Việt",
+      "description": "Giao diện và hỗ trợ hoàn toàn tiếng Việt."
+    },
+    {
+      "title": "Rẻ",
+      "description": "Rẻ hơn thuê ngoài ngay từ tháng đầu."
+    }
+  ],
+  "steps": [
+    "Kết nối shop của bạn",
+    "Chọn việc muốn tự động",
+    "Nhận kết quả mỗi sáng"
+  ],
+  "pricing": [
+    {
+      "name": "Cơ bản",
+      "price": "99k",
+      "period": "/tháng",
+      "features": [
+        "1 shop",
+        "Hỗ trợ qua Zalo"
+      ],
+      "highlighted": false
+    },
+    {
+      "name": "Pro",
+      "price": "249k",
+      "period": "/tháng",
+      "features": [
+        "3 shop",
+        "Ưu tiên hỗ trợ",
+        "Báo cáo tuần"
+      ],
+      "highlighted": true
+    }
+  ],
+  "faq": [
+    {
+      "q": "Khi nào ra mắt?",
+      "a": "Dự kiến trong 4-6 tuần. Người đăng ký sớm được dùng trước."
+    }
+  ],
+  "survey_question": "Hiện tại bạn giải quyết việc này thế nào?",
+  "survey_options": [
+    "Tự làm tay",
+    "Thuê người",
+    "Dùng công cụ khác",
+    "Chưa giải quyết"
+  ],
+  "thank_you": "Bạn đã có tên trong danh sách. Chúng tôi sẽ liên hệ sớm.",
+  "accent_color": "#2f5bea",
+  "lang_code": "vi",
+  "ui": {},
+  "meta_description": "Tự động hoá việc lặp lại cho shop online nhỏ."
+}

@@ -1,0 +1,1 @@
+"""ideaval – idea validation pipeline."""
